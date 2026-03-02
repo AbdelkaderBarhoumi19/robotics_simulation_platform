@@ -1,0 +1,15 @@
+# Python virtualenv
+backend/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Local notes not for GitHub
+technical_overview.txt
+
