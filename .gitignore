@@ -10,6 +10,5 @@ __pycache__/
 .vscode/
 .idea/
 
-# Local notes not for GitHub
-technical_overview.txt
+
 
